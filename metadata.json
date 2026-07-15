@@ -1,0 +1,8 @@
+{
+  "name": "Logistics Career Tracker",
+  "description": "A personal portfolio and career tracker for logistics and supply chain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
